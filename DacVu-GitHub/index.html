@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><title>Đặc Vụ Bóng Đêm</title>
+<link rel="stylesheet" href="game/style.css">
+<div id="airDot" hidden></div><section id="handUI"><button id="camBtn" onclick="toggleCam()">Bật webcam</button><div id="camView"><video id="camVideo" autoplay muted playsinline></video><canvas id="camScope" width="320" height="240"></canvas></div><div id="handText"></div><div id="camHint"><div id="rates" style="color:#8ffad4;font-size:11px"></div><label>Tâm <select id="stickSide" aria-label="Vị trí tâm điều khiển" style="color:#ffdf76;background:#142a41;padding:3px;border:1px solid #52708a;border-radius:4px"><option value=".5">Giữa</option><option value=".27">Trái</option><option value=".73">Phải</option></select></label> <label><input id="liteCam" type="checkbox">Nhẹ</label><br>Chụm trỏ + giữa · Đi<br>Xa tâm · Đi nhanh<br>Chữ V · Băng Trận<br>1, 3, 4 ngón · Chiêu<br>Nắm · Lướt<br>Cái + trỏ · Đánh thường<br>Cái + giữa · Mở menu</div></section><div id=menu></div><div id=hud hidden><div class=box id=stats></div><div id=boss></div><div id=mapFrame class=box><div id=quest></div><canvas id=radar width=182 height=154></canvas><div style="font-size:12px;color:#ffd285">● Bạn　<span style="color:#ff8585">● Quái</span>　● Cổng</div></div><div id=warning></div><button id=way hidden onclick="enterGate()">Đi tới cổng　[F]</button><button id="stagesBtn" onclick="showStages('battle')">Chọn màn · M</button><div id=skills></div><div id=help>WASD / Nhấp đất · Di chuyển　 Space · Đánh　 Shift · Lướt　 Esc · Dừng</div><div id=feed></div><div id=note></div></div><div id=dialog></div>
+<script src="ai_cam/hands.js"></script>
+<script src="assets/hand-model.js"></script>
+<script src="assets/three.min.js"></script>
+<script src="game/world.js"></script>
+<script src="ai_cam/controls.js"></script>
+<script src="game/main.js"></script>

@@ -1,5 +1,15 @@
 # Đặc Vụ Bóng Đêm
+## 🎮 ĐẶC VỤ BÓNG ĐÊM
 
+**Sinh viên thực hiện:** Nguyễn Đức Trường
+
+**Trường:** Đại học Đại Nam
+
+**Đề tài 10:** Game 3D điều khiển bằng cử chỉ tay
+
+[🎮 CHƠI GAME TRỰC TUYẾN](https://truongzedk.github.io/Dac-Vu-Bong-Dem/DacVu-GitHub/)
+
+[📂 XEM MÃ NGUỒN](./DacVu-GitHub/)
 **Game nhập vai 3D trên trình duyệt · Đề tài số 10 · Phiên bản 9**
 
 Một tín hiệu từ chiếc máy liên lạc dẫn Zero vào Rừng Linh Mộc. Để tìm em gái Linh Nhi, Zero phải lần theo mật hiệu tiếng chuông, vượt qua năm vùng đất và tìm ra người đứng sau chiếc mặt nạ Dạ Vương.
